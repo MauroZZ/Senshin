@@ -1,0 +1,42 @@
+[
+    {
+        "id": "junmai-ginjo",
+        "name": "Senshin Junmai Ginjo",
+        "type": "Sake",
+        "format": "720ml",
+        "abv": "15%",
+        "description": "Un sake de cuerpo medio con notas a melón y flores blancas. Elaborado con arroz Yamada Nishiki pulido al 60%.",
+        "image": "/assets/images/placeholder_bottle.png",
+        "pairing": "Sushi, Sashimi, Quesos suaves"
+    },
+    {
+        "id": "daiginjo-premium",
+        "name": "Senshin Daiginjo Premium",
+        "type": "Sake",
+        "format": "720ml",
+        "abv": "16%",
+        "description": "La joya de la corona. Arroz pulido al 50% para una pureza excepcional. Aromas a pera asiática y un final limpio y sedoso.",
+        "image": "/assets/images/placeholder_bottle.png",
+        "pairing": "Platos delicados, mariscos finos"
+    },
+    {
+        "id": "craft-gin",
+        "name": "Senshin Botanical Gin",
+        "type": "Gin",
+        "format": "700ml",
+        "abv": "42%",
+        "description": "Gin artesanal destilado con botánicos japoneses: Yuzu, Sansho y hojas de Sakura. Fresco, cítrico y complejo.",
+        "image": "/assets/images/placeholder_bottle.png",
+        "pairing": "Tónica premium, rodaja de jengibre"
+    },
+    {
+        "id": "whisky-blend",
+        "name": "Senshin Harmony Blend",
+        "type": "Whisky",
+        "format": "700ml",
+        "abv": "43%",
+        "description": "Un blend suave envejecido en barricas de Mizunara. Notas sutiles de incienso, sándalo y miel.",
+        "image": "/assets/images/placeholder_bottle.png",
+        "pairing": "Chocolate amargo, frutos secos"
+    }
+]

@@ -1,0 +1,16 @@
+[
+    {
+        "id": "origen",
+        "title": "El Origen de Senshin",
+        "image": "/assets/images/placeholder_story.png",
+        "snippet": "Nacimos de la búsqueda de la pureza ('Senshin' significa 'Espíritu Avanzado')...",
+        "content": "Senshin no es solo una marca, es una filosofía. Nacida en las montañas de Gifu, donde el agua es más pura que el cristal, nuestra misión siempre ha sido capturar la esencia de la naturaleza en cada botella. Respetamos las tradiciones de los maestros toji mientras innovamos con técnicas modernas de fermentación en frío."
+    },
+    {
+        "id": "proceso",
+        "title": "Artesanía Líquida",
+        "image": "/assets/images/placeholder_story.png",
+        "snippet": "Cada gota pasa por un proceso de 60 días de fermentación lenta...",
+        "content": "La paciencia es nuestro ingrediente más valioso. No apresuramos la naturaleza. Nuestro arroz se pule a mano y el agua fluye desde manantiales subterráneos filtrados por roca volcánica durante décadas. Este respeto por el tiempo es lo que otorga a nuestros destilados su carácter suave y profundo."
+    }
+]

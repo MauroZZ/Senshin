@@ -1,0 +1,47 @@
+[
+    {
+        "id": "sakura-spritz",
+        "name": "Sakura Spritz",
+        "image": "/assets/images/placeholder_cocktail.png",
+        "difficulty": "Fácil",
+        "ingredients": [
+            "60ml Senshin Junmai Ginjo",
+            "30ml Soda",
+            "15ml Jarabe de flor de cerezo",
+            "Hielo",
+            "Flor comestible para decorar"
+        ],
+        "preparation": "Llenar una copa de vino con hielo. Añadir el sake y el jarabe. Completar con soda y remover suavemente. Decorar.",
+        "description": "Una bebida refrescante que celebra la llegada de la primavera."
+    },
+    {
+        "id": "yuzu-gin-tonic",
+        "name": "Yuzu Gin & Tonic",
+        "image": "/assets/images/placeholder_cocktail.png",
+        "difficulty": "Fácil",
+        "ingredients": [
+            "50ml Senshin Botanical Gin",
+            "150ml Tónica Premium",
+            "Piel de Yuzu o Limón",
+            "Bayas de enebro",
+            "Hielo en cubos grandes"
+        ],
+        "preparation": "Enfriar la copa balón. Servir el gin sobre el hielo. Añadir la tónica suavemente para no romper la burbuja. Perfumar con la piel de cítrico.",
+        "description": "El clásico G&T elevado con la esencia cítrica japonesa del Yuzu."
+    },
+    {
+        "id": "samurai-sour",
+        "name": "Samurai Sour",
+        "image": "/assets/images/placeholder_cocktail.png",
+        "difficulty": "Medio",
+        "ingredients": [
+            "60ml Senshin Harmony Blend",
+            "30ml Jugo de limón fresco",
+            "20ml Jarabe de azúcar",
+            "1 clara de huevo (opcional)",
+            "Gotas de Angostura"
+        ],
+        "preparation": "Batir todos los ingredientes en coctelera sin hielo (dry shake). Añadir hielo y batir vigorosamente. Colar en vaso bajo con hielo nuevo.",
+        "description": "Sedoso, equilibrado y con el carácter del whisky japonés."
+    }
+]

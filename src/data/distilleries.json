@@ -1,0 +1,18 @@
+[
+    {
+        "id": "gifu-main",
+        "name": "Destilería Gifu",
+        "location": "Gifu, Japón",
+        "image": "/assets/images/placeholder_distillery.png",
+        "description": "Nuestra sede principal, ubicada a los pies de los Alpes Japoneses. Aquí elaboramos nuestros sakes premium aprovechando el agua de deshielo.",
+        "specialty": "Sake Junmai, Daiginjo"
+    },
+    {
+        "id": "kyoto-annex",
+        "name": "Kyoto Craft Lab",
+        "location": "Kyoto, Japón",
+        "image": "/assets/images/placeholder_distillery.png",
+        "description": "Un pequeño taller dedicado a la experimentación con botánicos locales para nuestros gins y licores especiales.",
+        "specialty": "Craft Gin, Licores botánicos"
+    }
+]
