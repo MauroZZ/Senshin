@@ -2,7 +2,7 @@
     {
         "id": "sakura-spritz",
         "name": "Sakura Spritz",
-        "image": "/assets/images/placeholder_cocktail.png",
+        "image": "/assets/images/497.webp",
         "difficulty": "Fácil",
         "ingredients": [
             "60ml Senshin Junmai Ginjo",
@@ -17,7 +17,7 @@
     {
         "id": "yuzu-gin-tonic",
         "name": "Yuzu Gin & Tonic",
-        "image": "/assets/images/placeholder_cocktail.png",
+        "image": "/assets/images/Diseno_sin_titulo_3.webp",
         "difficulty": "Fácil",
         "ingredients": [
             "50ml Senshin Botanical Gin",
@@ -32,7 +32,7 @@
     {
         "id": "samurai-sour",
         "name": "Samurai Sour",
-        "image": "/assets/images/placeholder_cocktail.png",
+        "image": "/assets/images/ERVA0403.webp",
         "difficulty": "Medio",
         "ingredients": [
             "60ml Senshin Harmony Blend",
