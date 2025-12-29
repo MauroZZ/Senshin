@@ -17,10 +17,12 @@ const Members = () => {
             <div style={{
                 maxWidth: '600px',
                 margin: '0 auto',
-                backgroundColor: 'var(--color-bg-secondary)',
+                backgroundColor: 'var(--color-card-bg)',
                 padding: '3rem',
                 textAlign: 'center',
-                border: '1px solid var(--color-border)'
+                border: 'none',
+                boxShadow: 'var(--shadow-soft)',
+                borderRadius: '8px'
             }}>
                 <h1 className="uppercase" style={{ fontSize: '2rem', marginBottom: '1rem', color: 'var(--color-accent-gold)' }}>Club Senshin</h1>
                 <p style={{ marginBottom: '2rem' }}>
@@ -43,9 +45,9 @@ const Members = () => {
                                 style={{
                                     width: '100%',
                                     padding: '1rem',
-                                    backgroundColor: 'var(--color-bg-primary)',
+                                    backgroundColor: 'var(--color-card-bg)',
                                     border: '1px solid var(--color-border)',
-                                    color: 'white',
+                                    color: 'var(--color-text-primary)',
                                     fontSize: '1rem'
                                 }}
                                 required

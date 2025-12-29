@@ -1,19 +1,23 @@
 .cocktail-item {
     display: flex;
-    background-color: var(--color-bg-secondary);
-    border: 1px solid var(--color-border);
+    background-color: var(--color-card-bg);
+    border: none;
     margin-bottom: 2rem;
     transition: all var(--transition-fast);
+    box-shadow: var(--shadow-soft);
+    border-radius: 8px;
+    overflow: hidden;
 }
 
 .cocktail-item:hover {
-    border-color: var(--color-accent-gold);
+    box-shadow: var(--shadow-lift);
 }
 
 .cocktail-image-container {
     flex: 1;
     min-width: 300px;
-    background-color: #1a1a1a;
+    background-color: #f0ece6;
+    /* Warm beige */
     display: flex;
     justify-content: center;
     align-items: center;
@@ -22,13 +26,13 @@
 .cocktail-placeholder-img {
     font-family: var(--font-heading);
     font-size: 5rem;
-    color: var(--color-text-secondary);
-    opacity: 0.2;
+    color: var(--color-accent-gold);
+    opacity: 0.3;
 }
 
 .cocktail-content {
     flex: 2;
-    padding: 2rem;
+    padding: 3rem;
 }
 
 .cocktail-header {
@@ -42,7 +46,7 @@
 
 .cocktail-name {
     font-size: 1.8rem;
-    color: var(--color-accent-gold);
+    color: var(--color-text-primary);
 }
 
 .cocktail-difficulty {
@@ -58,7 +62,7 @@
 .cocktail-desc {
     font-style: italic;
     margin-bottom: 2rem;
-    color: white;
+    color: var(--color-text-secondary);
 }
 
 .cocktail-details {
@@ -72,7 +76,8 @@
     font-size: 0.9rem;
     letter-spacing: 1px;
     margin-bottom: 1rem;
-    color: var(--color-text-secondary);
+    color: var(--color-accent-gold);
+    font-weight: 600;
 }
 
 .cocktail-section ul {
@@ -82,11 +87,11 @@
 
 .cocktail-section ul li {
     margin-bottom: 0.5rem;
-    color: #ddd;
+    color: var(--color-text-primary);
 }
 
 .cocktail-section p {
-    color: #ddd;
+    color: var(--color-text-primary);
 }
 
 @media (max-width: 768px) {
@@ -97,9 +102,14 @@
     .cocktail-image-container {
         height: 200px;
         min-width: auto;
+        width: 100%;
     }
 
     .cocktail-details {
         grid-template-columns: 1fr;
+    }
+
+    .cocktail-content {
+        padding: 1.5rem;
     }
 }

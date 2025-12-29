@@ -13,8 +13,8 @@
 }
 
 .navbar.scrolled {
-    background-color: rgba(10, 10, 10, 0.95);
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    background-color: var(--color-navbar-scrolled);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
     height: 70px;
 }
 
@@ -36,12 +36,14 @@
 
 .nav-menu {
     display: grid;
-    grid-template-columns: repeat(6, auto);
+    grid-template-columns: repeat(7, auto);
+    /* Increased for toggle */
     grid-gap: 2rem;
     list-style: none;
     text-align: center;
-    width: 70vw;
+    width: auto;
     justify-content: end;
+    align-items: center;
 }
 
 .nav-links {
@@ -60,6 +62,7 @@
 .nav-links.active {
     border-bottom: 2px solid var(--color-accent-gold);
     opacity: 1;
+    color: var(--color-accent-gold);
 }
 
 .menu-icon {

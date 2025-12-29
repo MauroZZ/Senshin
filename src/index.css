@@ -1,13 +1,23 @@
 :root {
-  /* Colors */
-  --color-bg-primary: #0a0a0a;
-  --color-bg-secondary: #141414;
-  --color-text-primary: #ffffff;
-  --color-text-secondary: #a0a0a0;
-  --color-accent-gold: #d4af37;
-  --color-accent-red: #8a1c1c;
-  --color-border: #333333;
-  --color-overlay: rgba(0, 0, 0, 0.7);
+  /* Colors - Organic Zen Palette */
+  --color-bg-primary: #f9f8f4;
+  /* Soft Cream */
+  --color-bg-secondary: #f0ece6;
+  /* Warm Beige */
+  --color-text-primary: #2c2c2c;
+  /* Soft Charcoal */
+  --color-text-secondary: #5a5a5a;
+  /* Slate Gray */
+  --color-accent-gold: #c5a059;
+  /* Muted Earthy Gold */
+  --color-accent-red: #a85858;
+  /* Muted Terra-cotta (replaces bright red) */
+  --color-border: #e0e0e0;
+  /* Soft Gray */
+  --color-overlay: rgba(249, 248, 244, 0.8);
+  /* Light overlay */
+  --color-overlay-dark: rgba(0, 0, 0, 0.4);
+  /* For image text contrast */
 
   /* Typography */
   --font-heading: 'Playfair Display', serif;
@@ -23,6 +33,33 @@
   /* Transitions */
   --transition-fast: 0.3s ease;
   --transition-smooth: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Shadows */
+  --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.05);
+  --shadow-lift: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+  /* Navbar */
+  --color-navbar-scrolled: rgba(255, 255, 255, 0.95);
+
+  /* Cards */
+  --color-card-bg: #ffffff;
+}
+
+[data-theme='dark'] {
+  --color-bg-primary: #0a0a0a;
+  --color-bg-secondary: #141414;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #a0a0a0;
+  --color-accent-gold: #d4af37;
+  --color-accent-red: #8a1c1c;
+  --color-border: #333333;
+  --color-overlay: rgba(0, 0, 0, 0.7);
+  --color-overlay-dark: rgba(0, 0, 0, 0.6);
+  --color-navbar-scrolled: rgba(10, 10, 10, 0.95);
+  --color-card-bg: #141414;
+
+  --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.5);
+  --shadow-lift: 0 10px 30px rgba(0, 0, 0, 0.7);
 }
 
 * {
@@ -39,9 +76,15 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-heading);
-  font-weight: 400;
+  font-weight: 500;
+  /* Increased slightly for readability */
   line-height: 1.2;
 }
 
@@ -87,9 +130,10 @@ button {
   letter-spacing: 2px;
   font-size: 0.9rem;
   transition: all var(--transition-fast);
+  background-color: transparent;
 }
 
 .btn-primary:hover {
   background-color: var(--color-accent-gold);
-  color: var(--color-bg-primary);
+  color: white;
 }

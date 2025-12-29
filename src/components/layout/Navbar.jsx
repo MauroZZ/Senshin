@@ -1,5 +1,6 @@
 import { Link, NavLink } from 'react-router-dom';
 import { useState, useEffect } from 'react';
+import ThemeToggle from './ThemeToggle';
 import './Navbar.css';
 
 const Navbar = () => {
@@ -60,6 +61,9 @@ const Navbar = () => {
                         <NavLink to="/members" className="nav-links" onClick={closeMenu}>
                             Miembros
                         </NavLink>
+                    </li>
+                    <li className="nav-item">
+                        <ThemeToggle />
                     </li>
                 </ul>
             </div>

@@ -37,14 +37,17 @@ const Stories = () => {
                         <div key={story.id} style={{
                             display: 'flex',
                             flexDirection: index % 2 === 0 ? 'row' : 'row-reverse',
-                            backgroundColor: 'var(--color-bg-secondary)',
-                            border: '1px solid var(--color-border)'
+                            backgroundColor: 'var(--color-card-bg)',
+                            border: 'none',
+                            boxShadow: 'var(--shadow-soft)',
+                            borderRadius: '8px',
+                            overflow: 'hidden'
                         }}>
-                            <div style={{ flex: 1, minHeight: '300px', backgroundColor: '#222' }}>
+                            <div style={{ flex: 1, minHeight: '300px', backgroundColor: 'var(--color-bg-secondary)' }}>
                                 {/* Placeholder Image */}
                             </div>
                             <div style={{ flex: 1, padding: '3rem', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
-                                <h2 style={{ marginBottom: '1rem', color: 'var(--color-accent-gold)' }}>{story.title}</h2>
+                                <h2 style={{ marginBottom: '1rem', color: 'var(--color-text-primary)' }}>{story.title}</h2>
                                 <p style={{ marginBottom: '1.5rem', fontStyle: 'italic', opacity: 0.8 }}>{story.snippet}</p>
                                 <p style={{ lineHeight: 1.8 }}>{story.content}</p>
                             </div>

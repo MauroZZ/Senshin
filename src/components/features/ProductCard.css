@@ -1,21 +1,23 @@
 .product-card {
-    background-color: var(--color-bg-secondary);
-    border: 1px solid var(--color-border);
+    background-color: var(--color-card-bg);
+    border: 1px solid transparent;
     transition: all var(--transition-fast);
     height: 100%;
     display: flex;
     flex-direction: column;
+    box-shadow: var(--shadow-soft);
+    border-radius: 4px;
+    overflow: hidden;
 }
 
 .product-card:hover {
     transform: translateY(-5px);
-    border-color: var(--color-accent-gold);
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    box-shadow: var(--shadow-lift);
 }
 
 .product-image-container {
     height: 300px;
-    background-color: #222;
+    background-color: #f7f7f7;
     position: relative;
     overflow: hidden;
     display: flex;
@@ -27,7 +29,7 @@
     max-height: 80%;
     max-width: 80%;
     object-fit: contain;
-    filter: grayscale(20%);
+    filter: grayscale(10%);
     transition: all var(--transition-smooth);
 }
 
@@ -42,7 +44,7 @@
     left: 0;
     width: 100%;
     padding: 1rem;
-    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.4));
     opacity: 0;
     transition: all var(--transition-fast);
 }
@@ -55,7 +57,8 @@
     display: flex;
     justify-content: space-between;
     font-size: 0.8rem;
-    color: var(--color-accent-gold);
+    color: white;
+    font-weight: 500;
 }
 
 .product-info {
@@ -70,18 +73,19 @@
     font-size: 0.75rem;
     letter-spacing: 2px;
     color: var(--color-text-secondary);
+    opacity: 0.8;
     margin-bottom: 0.5rem;
 }
 
 .product-name {
     font-size: 1.25rem;
     margin-bottom: 1rem;
-    font-weight: 500;
-    color: white;
+    font-weight: 600;
+    color: var(--color-text-primary);
 }
 
 .product-desc {
-    font-size: 0.9rem;
+    font-size: 0.95rem;
     color: var(--color-text-secondary);
     margin-bottom: 1.5rem;
     flex: 1;
@@ -89,10 +93,10 @@
 }
 
 .product-pairing {
-    border-top: 1px solid var(--color-border);
+    border-top: 1px solid var(--color-bg-secondary);
     padding-top: 1rem;
     font-size: 0.85rem;
-    color: #ccc;
+    color: var(--color-text-secondary);
 }
 
 .product-pairing strong {

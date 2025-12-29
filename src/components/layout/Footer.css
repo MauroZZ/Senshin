@@ -44,6 +44,7 @@
     text-transform: uppercase;
     letter-spacing: 1px;
     margin-bottom: var(--spacing-sm);
+    font-weight: 600;
 }
 
 .footer-column ul li {
